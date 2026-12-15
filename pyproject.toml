@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=42"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "baran-codeindex"
+version = "1.0.0"
+description = "Queryable codebase index (symbols + import graph), stdlib only, offline"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+authors = [{ name = "Baran Avisat", email = "baranavisat@gmail.com" }]
+keywords = ["codebase", "knowledge-graph", "index", "symbols", "imports", "offline", "agents"]
+dependencies = []
+
+[project.scripts]
+baranindex = "baranindex:main"
+
+[project.urls]
+Homepage = "https://github.com/aoodiakdiro0001-ops/baran-codeindex"
+Repository = "https://github.com/aoodiakdiro0001-ops/baran-codeindex"
+
+[tool.setuptools]
+py-modules = ["baranindex"]
